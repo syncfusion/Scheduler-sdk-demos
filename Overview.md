@@ -1,0 +1,125 @@
+# Syncfusion Scheduler SDK demos overview
+
+This repository contains demo projects for the Syncfusion Scheduler SDK. The demos cover the Scheduler, Calendar, Smart Scheduler and the date and time pickers. Each platform has its own folder. This page lists the sample folder for each control on each platform, and the user guide for that control.
+
+* [Included components](#included-components)
+* [Scheduler](#scheduler)
+* [Calendar](#calendar)
+* [Smart Scheduler](#smart-scheduler)
+* [Date Picker](#date-picker)
+* [Time Picker](#time-picker)
+* [DateTime Picker](#datetime-picker)
+* [DateRange Picker](#daterange-picker)
+* [Notes](#notes)
+
+## <a name="included-components"></a>Included components
+
+| Component | What it does |
+|---|---|
+| Scheduler | Creates, edits and shows appointments in day, week, month, agenda, year and timeline views. Supports recurrence and resources. |
+| Calendar | Selects single dates, multiple dates or date ranges. Moves between month, year, decade and century views. |
+| Smart Scheduler | Manages appointments from plain language text. Detects conflicts and summarizes schedules. |
+| Date Picker | Selects a date from a popup or drop-down. |
+| Time Picker | Selects a time from a popup or drop-down, with formats and intervals. |
+| DateTime Picker | Selects a date and time together. |
+| DateRange Picker | Selects a range of dates, with minimum and maximum limits. |
+
+## <a name="scheduler"></a>Scheduler
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| React | `React/schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/react/schedule/getting-started) |
+| Angular | `Angular/schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/angular/schedule/getting-started) |
+| Blazor | `Blazor/Common/Pages/Schedule/Scheduler` | [Getting started](https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-webapp) |
+| JavaScript | `JavaScript/schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/schedule/getting-started) |
+| TypeScript | `TypeScript/schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/getting-started) |
+| Vue | `Vue/schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/schedule/getting-started-vue-3) |
+| ASP.NET Core | `ASP.NET Core/Pages/Schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/getting-started) |
+| ASP.NET MVC | `ASP.NET MVC/Views/Schedule` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/schedule/getting-started) |
+| .NET MAUI | `MAUI/scheduler` | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/schedule/getting-started) |
+| WPF | `WPF/scheduler` | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/schedule/getting-started) |
+| Windows Forms | `Windows/schedulecontrol` | [Getting started](https://help.syncfusion.com/scheduler-sdk/winforms/schedule/getting-started) |
+| WinUI | `WinUI/scheduler` | [Getting started](https://help.syncfusion.com/scheduler-sdk/winui/schedule/getting-started) |
+
+## <a name="calendar"></a>Calendar
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| React | `React/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/react/calendar/getting-started) |
+| Angular | `Angular/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/angular/calendar/getting-started) |
+| Blazor | `Blazor/Common/Pages/Calendars/Calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/blazor/calendar/getting-started-with-web-app) |
+| JavaScript | `JavaScript/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/calendar/es5-getting-started) |
+| TypeScript | `TypeScript/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/calendar/getting-started) |
+| Vue | `Vue/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/calendar/getting-started) |
+| ASP.NET Core | `ASP.NET Core/Pages/Calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/calendar/getting-started) |
+| ASP.NET MVC | `ASP.NET MVC/Views/Calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/calendar/getting-started) |
+| .NET MAUI | `MAUI/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/calendar/getting-started) |
+| WPF | `WPF/datetime/CalenderEdit` | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/calendar/getting-started) |
+| Windows Forms | `Windows/editor/SfCalendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/winforms/calendar/getting-started) |
+| WinUI | `WinUI/calendar` | [Getting started](https://help.syncfusion.com/scheduler-sdk/winui/calendar/getting-started) |
+
+## <a name="smart-scheduler"></a>Smart Scheduler
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| .NET MAUI | `MAUI/smartscheduler` | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/smart-scheduler/getting-started) |
+
+## <a name="date-picker"></a>Date Picker
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| React | `React/datepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/react/date-picker/getting-started) |
+| Angular | `Angular/datepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/angular/date-picker/getting-started) |
+| Blazor | `Blazor/Common/Pages/Calendars/DatePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/blazor/date-picker/getting-started-with-web-app) |
+| JavaScript | `JavaScript/datepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/date-picker/es5-getting-started) |
+| TypeScript | `TypeScript/datepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/date-picker/getting-started) |
+| Vue | `Vue/datepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/date-picker/getting-started) |
+| ASP.NET Core | `ASP.NET Core/Pages/DatePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/date-picker/getting-started) |
+| ASP.NET MVC | `ASP.NET MVC/Views/DatePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/date-picker/getting-started) |
+| .NET MAUI | `MAUI/picker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/date-picker/getting-started) |
+| WPF | `WPF/datetime/DatePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/date-picker/getting-started) |
+| WinUI | `WinUI/datetime/Views/DatePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/winui/date-picker/getting-started) |
+
+## <a name="time-picker"></a>Time Picker
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| React | `React/timepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/react/time-picker/getting-started) |
+| Angular | `Angular/timepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/angular/time-picker/getting-started) |
+| Blazor | `Blazor/Common/Pages/Calendars/TimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/blazor/time-picker/getting-started-webapp) |
+| JavaScript | `JavaScript/timepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/time-picker/es5-getting-started) |
+| TypeScript | `TypeScript/timepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/time-picker/getting-started) |
+| Vue | `Vue/timepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/time-picker/vue3-getting-started) |
+| ASP.NET Core | `ASP.NET Core/Pages/TimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/time-picker/getting-started) |
+| ASP.NET MVC | `ASP.NET MVC/Views/TimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/time-picker/getting-started) |
+| .NET MAUI | `MAUI/picker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/time-picker/getting-started) |
+| WPF | `WPF/datetime/TimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/time-picker/getting-started) |
+| WinUI | `WinUI/datetime/Views/TimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/winui/time-picker/getting-started) |
+
+## <a name="datetime-picker"></a>DateTime Picker
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| React | `React/datetimepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/react/datetime-picker/getting-started) |
+| Angular | `Angular/datetimepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/angular/datetime-picker/getting-started) |
+| Blazor | `Blazor/Common/Pages/Calendars/DateTimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/blazor/datetime-picker/getting-started-with-web-app) |
+| JavaScript | `JavaScript/datetimepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/datetime-picker/es5-getting-started) |
+| TypeScript | `TypeScript/datetimepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/datetime-picker/getting-started) |
+| Vue | `Vue/datetimepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/datetime-picker/vue3-getting-started) |
+| ASP.NET Core | `ASP.NET Core/Pages/DateTimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/datetime-picker/getting-started) |
+| ASP.NET MVC | `ASP.NET MVC/Views/DateTimePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/datetime-picker/getting-started) |
+| .NET MAUI | `MAUI/picker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/datetime-picker/getting-started) |
+| WPF | `WPF/datetime/DatePicker` (`DateTimePickerDemo.xaml`) | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/datetime-picker/getting-started) |
+
+## <a name="daterange-picker"></a>DateRange Picker
+
+| Platform | Sample folder | User guide |
+|---|---|---|
+| React | `React/daterangepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/react/daterange-picker/getting-started) |
+| Angular | `Angular/daterangepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/angular/daterange-picker/getting-started) |
+| Blazor | `Blazor/Common/Pages/Calendars/DateRangePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/blazor/daterange-picker/getting-started-with-web-app) |
+| JavaScript | `JavaScript/daterangepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/daterange-picker/es5-getting-started) |
+| TypeScript | `TypeScript/daterangepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/daterange-picker/getting-started) |
+| Vue | `Vue/daterangepicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/daterange-picker/vue3-getting-started) |
+| ASP.NET Core | `ASP.NET Core/Pages/DateRangePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/daterange-picker/getting-started) |
+| ASP.NET MVC | `ASP.NET MVC/Views/DateRangePicker` | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/daterange-picker/getting-started) |

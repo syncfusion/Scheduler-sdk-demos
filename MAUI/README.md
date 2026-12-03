@@ -20,7 +20,7 @@ This section guides you to run the demos and find the samples for each control.
 ## <a name="how-to-run-the-demos"></a>How to run the demos
 
 1. Clone or download this repository.
-2. Open the solution for the control. For example, to run the Scheduler demos, open `Maui/scheduler/SampleBrowser.Maui.Scheduler.sln`.
+2. Open the solution for the control. For example, to run the Scheduler demos, open `MAUI/scheduler/SampleBrowser.Maui.Scheduler.sln`.
 3. Restore the NuGet packages. The `Syncfusion.Maui.*` packages download on restore.
 4. Set the sample browser project as the startup project and select a target platform.
 5. Build and run.
