@@ -1,217 +1,64 @@
-# React Sample Configuration
+# Syncfusion Scheduler SDK – React Demos
 
-## Adding your sample folder
-Create  new folder in 'src' location and name the folder as control name for example "grid” it is control name.
+Ready-to-run React demos for the Syncfusion Scheduler SDK. This folder is a **pre-built (production) sample browser**, so there is nothing to install or compile – serve the folder and open it in a browser.
 
-_Note: Do not use whitespace at any cause in folder’s name. Use “-” instead of space._
+## Components included
 
-## Adding the sample
+| Component | Folder | Samples | npm package |
+| --- | --- | --- | --- |
+| Scheduler | [`schedule/`](schedule/) | 81 | `@syncfusion/ej2-react-schedule` |
+| Calendar | [`calendar/`](calendar/) | 7 | `@syncfusion/ej2-react-calendars` |
+| DatePicker | [`datepicker/`](datepicker/) | 7 | `@syncfusion/ej2-react-calendars` |
+| DateRangePicker | [`daterangepicker/`](daterangepicker/) | 6 | `@syncfusion/ej2-react-calendars` |
+| DateTimePicker | [`datetimepicker/`](datetimepicker/) | 6 | `@syncfusion/ej2-react-calendars` |
+| TimePicker | [`timepicker/`](timepicker/) | 5 | `@syncfusion/ej2-react-calendars` |
 
-Add the sample component tsx file in the sample folder.Below steps are need to be considered on sample creation
+Every React sample ships in two flavours: a **class component** version (`<sample>/`) and a **functional component** version using hooks (`<sample>-functional/`). The counts above are unique samples.
 
- * Sample component must extend the "SampleBase" component class from the path "src/common/sample-base" file.
- * Sample tag  must be enclosed between the "control-section" div.
- * In all samples description is need to be added. Add sample description  within the div tag with id as **description**.
+## Prerequisites
 
-```javascript
-import * as ReactDOM from 'react-dom';
-import * as React from 'react';
-import { SampleBase } from '../common/sample-base';
-export class Default extends SampleBase<{}, {}> {
-  
-  render() {
-    return (       
-      <div className = 'control-pane'>
-        <div className='control-section'>
-          //sample component tags
-        </div>
-        <div id="description">
-          // sample description
-        </div>
-      </div>
-    )
-  }
-}
+- [Node.js](https://nodejs.org/) 18 or later (provides `npx`)
+- A modern browser (Chrome, Edge, Firefox or Safari)
+- An internet connection – some scripts and styles load from CDNs, and samples such as *Remote Data* and *Sync Google Calendar* fetch live data
 
-```
-Refer the  [sample](https://github.com/syncfusion/ej2-react-samples/blob/master/src/grid/default.tsx) for example sample component.
+## Run the demos
 
-Note: Do not use whitespace at any cause in file’s name. Use “-” instead of space.
+1. Open a terminal in this folder:
 
-## Adding property section
-To add  the "propertypane”  in the sample use tag `PropertyPane` from "common/property-pane" .Configure your sample properties as like below code snippet.
+   ```bash
+   cd React
+   ```
 
-```
-<PropertyPane title='Properties'>
-                <table id="property" title="Properties" className='property-panel-table' style={{ width: '100%' }}>
-                    <tr>
-                        <td style={{ width: '30%' }}>
-                            <div className="col-md-4" style={{ paddingTop: "8px" }}>
-                                GridLines
-                    </div>
-                        </td>
-                        <td style={{ width: '70%', paddingRight: '10px' }}>
-                            <div>
-                                <select id="ddl" name="ddl" onChange={this.change.bind(this)} className="form-control" style={{ padding: "6px" }} ref={d => this.dropElement = d}>
-                                    <option value="default">Default</option>
-                                    <option value="both">Both</option>
-                                    <option value="none">None</option>
-                                    <option value="horizontal">Horizontal</option>
-                                    <option value="vertical">Vertical</option>
-                                </select>
-                            </div>
-                        </td>
-                    </tr>
-                </table>
-            </PropertyPane>
+2. Start a static web server:
 
-```
-Refer the [PropertyPanesample](https://github.com/syncfusion/ej2-react-samples/blob/master/src/grid/adaptive.tsx) for propertyPane example.
+   ```bash
+   npx serve
+   ```
 
-## Add Routing for your sample
+   The first run asks to download the [`serve`](https://www.npmjs.com/package/serve) package – answer `y` (or use `npx -y serve` to skip the prompt).
 
-Create the "config.tsx” file inside of your control folder.Configure your "config.tsx file" file as like below code snippet.
+3. Open **http://localhost:3000** in your browser and pick a component from the left navigation pane.
 
-```
-export const GridSampleOrder:Object = [
-    { 'path': 'grid/default', 'component':'Default', 'name': 'Default Functionalities', 'order': '01', 'category': 'Grid' },
-    { 'path': 'grid/gridlines', 'component':'GridLines', 'name': 'GridLines', 'order': '01', 'category': 'Grid', hideOnDevice: true }
-]
+To use a different port:
 
+```bash
+npx serve -l 5000
 ```
 
-**Fields Description:**
+> **Note:** Opening `index.html` directly from the file system (`file://`) will not work – the demos must be served over HTTP.
 
- * _path :_ Specifies the sample router path. Path must be same as "sampleFolderName/sampleFileName".
-  
- * _component :_ Specifies the name of the sample component.
-  
- * _name :_ Specifies the sample name to be displayed.
-  
- * _order :_ Specifies the order in which sample to be displayed.
-  
- * _category :_ Specifies the sample category.
+## Troubleshooting
 
-*Note: set **hideOnDevice** as true if you want to hide a sample in devices.*
+- **Port 3000 is already in use** – `serve` picks another port automatically and prints it in the terminal, or choose one with `npx serve -l <port>`.
+- **Blank page or missing styles** – make sure you ran `npx serve` from inside this folder (not the repository root) and are not opening files via `file://`.
+- **A sample shows no data** – samples that use remote services need an internet connection.
 
-## Configure Sample List
+## Resources
 
-Add your samples in “samplelist.tsx” located in “/src/common” folder
-1.	Import your sampleOrder  array from the component config file.
-2.	Add your samples in samplesList as Like below
+- Online demos: https://ej2.syncfusion.com/react/demos/
+- Scheduler documentation: https://ej2.syncfusion.com/react/documentation/schedule/getting-started
+- Sample source code: https://github.com/syncfusion/ej2-react-samples
 
-```
-import * as React from 'react';
-import { GridSampleOrder } from '../grid/config';
+## License
 
-export let samplesList: any = [
-
-    {
-        'name': 'Grid', 'category': 'Grids', 'order': '02', 'path': 'grid', 'samples': GridSampleOrder
-    }
-];
-```
-
-## Adding your control dependency
-
-Add your dependency in “package.json” file inside the dependencies.
-
-Note: Here, '\*' Specifies that install the latest published package form the online. '\*' is recommended for Syncfusion packages.
-
-```
-"dependencies": {
-        "@syncfusion/ej2-react-grids": "*"
-},
-```
-# Using the samples
-
-## Installing
-
-Before installation check `@syncfusion:registry=http://nexus.syncfusion.com/repository/ej2-production/` is available in npmrc file. Then use the below command to install all dependent packages.
-
-```
-npm install
-```
-
-## Build
-
-Use `npm run build` command to compile the source files. It calls the following tasks synchronously,
-
-1. SEO changes
-2. Build
-3. Styles ship
-4. Site-map generate.
-
-### SEO changes
-
-It will set meta data and description for the h1 tag to show our components first in search engine. Use the below command to run it individual. 
-
-```
-gulp SEO-changes
-```
-
-### Build
-
-Use the below command to generate scripts, styles, locale and sample lists.
-
-```
-gulp build
-```
-It runs the following tasks synchronously,
-
-1. Scripts
-2. Styles
-
-#### **Scripts**
-
- It compiles the Typescript files and use the below command to run this task.
-
-```
-gulp scripts
-```
-
-#### **Styles**
-
-`gulp styles` command is used to compile default themes. It calls the following two tasks synchronously.
-
-1. Default theme
-2. Compile styles
-
-#### Default theme
-
-Use the below command to generate default theme files.
-
-```
-gulp default-theme
-```
-
-#### Compile Styles
-It compiles the scss file to css file. To run this task use the below command,
-
-```
-gulp compile-styles
-```
-
-### Styles Shipping
-
-It copies css files for themes from node_modules. Use the below command to run it individual.
-
-```
-gulp styles-ship
-```
-
-### Site map generation
-
-The below command combines sample of all components and store it in sitemap-demos.xml file to index our components, samples, documents in search engine.
-
-```
-gulp sitemap-generate
-```
-
-## Running the Sample Browser
-
-To run your sample browser you can use any of the following command.
-
-```
-gulp serve
-```
+Syncfusion components are commercial products. Using them requires a valid [Syncfusion license](https://www.syncfusion.com/sales/products) or the free [Community License](https://www.syncfusion.com/products/communitylicense). See the `license` file and `Syncfusion_License.js` in this folder for details.
