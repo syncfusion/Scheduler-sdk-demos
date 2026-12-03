@@ -1,0 +1,1 @@
+window.sampleSkip = ["ai-schedule","calendar","datepicker","daterangepicker","datetimepicker","images","schedule","timepicker"]
