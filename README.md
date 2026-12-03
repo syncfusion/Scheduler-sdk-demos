@@ -1,5 +1,4 @@
 # Scheduler-sdk-demos
-Demos for the Syncfusion Scheduler SDK: Scheduler, Calendar and date/time picker samples for every supported platform.
 
 This repository contains demo projects for the Syncfusion Scheduler SDK. The demos cover the Scheduler, Calendar, Smart Scheduler and the date and time pickers. Each platform has its own folder. This page lists the sample folder for each control on each platform, and the user guide for that control. Select a sample folder name to open it.
 
