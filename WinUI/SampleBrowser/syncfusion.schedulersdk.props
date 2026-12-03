@@ -1,0 +1,15 @@
+<Project>
+	<Import Project="..\syncfusion.common.desktop.props" />
+	<Import Project="..\common\syncfusion.demoscommon.props" />
+	<Import Project="..\scheduler\syncfusion.scheduler.props" />
+	<Import Project="..\calendar\syncfusion.calendar.props" />
+	<Import Project="..\datetime\syncfusion.datetime.props" />
+	<ItemGroup>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageReference Include="ColorCode.WinUI" Version="2.0.15" />
+		<PackageReference Include="Syncfusion.Calendar.WinUI" Version="*" />
+		<PackageReference Include="Syncfusion.Chat.WinUI" Version="*" />
+		<PackageReference Include="Syncfusion.Scheduler.WinUI" Version="*" />
+		<PackageReference Include="Syncfusion.Telemetry" Version="*" />
+	</ItemGroup>
+</Project>
