@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35323.107
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "syncfusion.samplebrowser.wpf_schedulersdk_Net462", "syncfusion.samplebrowser.wpf_schedulersdk_Net462.csproj", "{BD27B715-50C1-4CED-AA70-D4D27852D284}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "syncfusion.schedulerdemos.wpf_lib_Net462", "../scheduler/syncfusion.schedulerdemos.wpf_lib_Net462.csproj", "{E273B058-AE2E-E768-63C2-91B9A8338A8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "syncfusion.demoscommon.wpf_lib_Net462", "../common/syncfusion.demoscommon.wpf_lib_Net462.csproj", "{29FC635B-9321-A999-7AFF-F05155F102E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "syncfusion.datetimedemos.wpf_lib_Net462", "../datetime/syncfusion.datetimedemos.wpf_lib_Net462.csproj", "{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+		Release-Xml|Any CPU = Release-Xml|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD27B715-50C1-4CED-AA70-D4D27852D284}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD27B715-50C1-4CED-AA70-D4D27852D284}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD27B715-50C1-4CED-AA70-D4D27852D284}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD27B715-50C1-4CED-AA70-D4D27852D284}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD27B715-50C1-4CED-AA70-D4D27852D284}.Release-Xml|Any CPU.ActiveCfg = Release|Any CPU
+		{BD27B715-50C1-4CED-AA70-D4D27852D284}.Release-Xml|Any CPU.Build.0 = Release|Any CPU
+		{E273B058-AE2E-E768-63C2-91B9A8338A8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E273B058-AE2E-E768-63C2-91B9A8338A8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E273B058-AE2E-E768-63C2-91B9A8338A8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E273B058-AE2E-E768-63C2-91B9A8338A8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E273B058-AE2E-E768-63C2-91B9A8338A8B}.Release-Xml|Any CPU.ActiveCfg = Release|Any CPU
+		{E273B058-AE2E-E768-63C2-91B9A8338A8B}.Release-Xml|Any CPU.Build.0 = Release|Any CPU
+		{29FC635B-9321-A999-7AFF-F05155F102E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29FC635B-9321-A999-7AFF-F05155F102E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29FC635B-9321-A999-7AFF-F05155F102E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29FC635B-9321-A999-7AFF-F05155F102E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29FC635B-9321-A999-7AFF-F05155F102E8}.Release-Xml|Any CPU.ActiveCfg = Release|Any CPU
+		{29FC635B-9321-A999-7AFF-F05155F102E8}.Release-Xml|Any CPU.Build.0 = Release|Any CPU
+		{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}.Release-Xml|Any CPU.ActiveCfg = Release|Any CPU
+		{E79F8579-D6C1-15C8-C2DE-F38367FBCA57}.Release-Xml|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD776363-5D88-45AB-84A5-909E18D44B8D}
+	EndGlobalSection
+EndGlobal
