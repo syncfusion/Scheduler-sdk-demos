@@ -1,0 +1,335 @@
+.annual-leave-scheduler .annual-leave-wrapper {
+    min-height: 650px;
+}
+
+.annual-leave-scheduler .e-appointment,
+.annual-leave-scheduler .e-appointment-details {
+    border-radius: 10px;
+}
+
+.annual-leave-scheduler .e-timeline-month-view .e-appointment {
+    min-height: 58px !important;
+    height: auto !important;
+}
+
+.annual-leave-scheduler .annual-leave-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 8px;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.annual-leave-scheduler .annual-leave-card__header {
+    display: flex;
+    align-items: center;
+}
+
+.annual-leave-scheduler .annual-leave-duration {
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.annual-leave-scheduler .annual-leave-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.annual-leave-scheduler .annual-leave-badge-pending {
+    background: rgba(254, 240, 230, 0.96);
+    color: #CA5010;
+}
+
+.annual-leave-scheduler .annual-leave-status-pending {
+    background: rgb(202, 80, 16) !important;
+    border: 1px solid #A9430D !important;
+    color: #FFFFFF !important;
+}
+
+.annual-leave-scheduler .annual-leave-badge-approved {
+    background: rgba(232, 245, 233, 0.96);
+    color: rgb(46, 125, 50);
+}
+
+.annual-leave-scheduler .annual-leave-status-approved {
+    background: rgb(46, 125, 50) !important;
+    border: 1px solid rgb(39, 105, 42) !important;
+    color: #ffffff !important;
+}
+
+.annual-leave-scheduler .e-timeline-month-view .e-resource-left-td {
+    vertical-align: bottom;
+}
+
+.annual-leave-scheduler .e-timeline-month-view .e-resource-left-td .e-resource-text {
+    display: flex;
+    font-weight: 500;
+    padding: 0;
+}
+
+.annual-leave-scheduler .e-timeline-month-view .e-resource-left-td .e-resource-text > div {
+    border-right: 1px solid #e9ecef;
+    border-top: 1px solid #e9ecef;
+    flex: 0 0 50%;
+    font-weight: 500;
+    height: 36px;
+    line-height: 34px;
+    padding-left: 8px;
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.annual-leave-scheduler .e-timeline-month-view .e-resource-left-td .e-resource-text > div {
+    border-top: 0;
+}
+
+.annual-leave-scheduler .e-timeline-month-view .e-resource-left-td .e-resource-text > div:last-child {
+    border-right: 0;
+}
+
+.annual-leave-scheduler .template-wrap {
+    display: flex;
+    height: 100%;
+    text-align: left;
+}
+
+.annual-leave-scheduler .template-wrap > div {
+    border-right: 1px solid var(--color-sf-border-light, #e9ecef);
+    flex: 0 0 50%;
+    font-weight: 500;
+    overflow: hidden;
+    padding-left: 8px;
+    text-overflow: ellipsis;
+    font-size: 13px;
+}
+
+.annual-leave-scheduler .template-wrap:not(.header-indent) > div {
+    line-height: 88px;
+}
+
+.annual-leave-scheduler .header-indent > div {
+    line-height: 35px;
+}
+
+.annual-leave-scheduler .template-wrap > div:last-child {
+    border-right: 0;
+}
+
+.annual-leave-scheduler .e-resource-left-td {
+    width: 260px !important;
+}
+
+.annual-leave-scheduler .annual-leave-context-menu.e-contextmenu .e-menu-item .e-menu-icon {
+    font-size: 12px;
+}
+
+.annual-leave-scheduler .e-bigger .annual-leave-context-menu.e-contextmenu .e-menu-item .e-menu-icon {
+    font-size: 14px;
+}
+
+.annual-leave-scheduler .e-schedule .e-timeline-view .e-resource-cells, .e-schedule .e-timeline-month-view .e-resource-cells {
+    padding-left: 0px !important;
+}
+
+/* RTTL */
+
+.annual-leave-scheduler.e-rtl .e-resource-text {
+    flex-direction: row-reverse;
+}
+
+.annual-leave-scheduler.e-rtl .template-wrap {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.annual-leave-scheduler.e-rtl .header-indent {
+    flex-direction: row-reverse;
+}
+
+.annual-leave-scheduler.e-rtl .e-resource-text > div,
+.annual-leave-scheduler.e-rtl .template-wrap > div {
+    direction: rtl;
+    text-align: right;
+    padding-right: 8px;
+}
+
+.annual-leave-scheduler.e-rtl .e-resource-text > div:last-child,
+.annual-leave-scheduler.e-rtl .template-wrap > div:last-child {
+    border-left: 0;
+}
+
+.annual-leave-scheduler .e-schedule.e-rtl .e-timeline-view .e-resource-cells, .e-schedule.e-rtl .e-timeline-month-view .e-resource-cells{
+    padding-right: 0px;
+}
+
+
+/* Material Dark */
+.material-dark .annual-leave-scheduler .e-resource-text > div,
+.material-dark .annual-leave-scheduler .template-wrap > div {
+  border-color: #616161;
+}
+
+/* Material3 Dark */
+.material3-dark .annual-leave-scheduler .e-resource-text > div,
+.material3-dark .annual-leave-scheduler .template-wrap > div {
+  border-color: #444746;
+}
+
+@media (max-width: 1024px) {
+
+    .annual-leave-scheduler .e-resource-left-td {
+        width: 180px !important;
+    }
+
+    .annual-leave-scheduler .template-wrap {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+        gap: 2px;
+        height: 100%;
+        padding: 6px 12px;
+    }
+
+    .annual-leave-scheduler .template-wrap > div {
+        flex: none !important;
+        border: 0 !important;
+        padding: 0 !important;
+        line-height: normal !important;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .annual-leave-scheduler .template-wrap > div:first-child {
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .annual-leave-scheduler .template-wrap > div:last-child {
+        font-size: 11px;
+        color: #6b7280;
+    }
+
+    .annual-leave-scheduler .header-indent > div:last-child {
+        display: none;
+    }
+
+    .annual-leave-scheduler .e-timeline-month-view .e-resource-left-td .e-resource-text > div {
+        flex: none !important;
+        border: 0 !important;
+        height: auto !important;
+        line-height: normal !important;
+        padding: 0 !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    .annual-leave-scheduler .e-resource-cells.e-active,
+    .annual-leave-scheduler .e-resource-cells.e-selected {
+        background: transparent !important;
+    }
+
+    .annual-leave-scheduler .e-fullrow {
+        height: 60px !important;
+    }
+
+    .annual-leave-scheduler .e-list-item {
+        line-height: 60px;
+    }
+}
+
+.annual-leave-scheduler .template-wrap > div:last-child {
+    font-size: 11px;
+    padding-left: 8px;
+}
+
+@media (max-width: 1024px) {
+
+    .annual-leave-scheduler .template-wrap {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        text-align: left !important;
+    }
+
+    .annual-leave-scheduler .template-wrap > div {
+        flex: none !important;
+        width: auto !important;
+        border: 0 !important;
+    }
+
+    .annual-leave-scheduler .e-resource-text > div {
+        border: 0 !important;
+        width: auto !important;
+        flex: none !important;
+    }
+}
+
+.annual-leave-scheduler .e-appointment {
+  position: relative;
+}
+
+.annual-leave-scheduler .leave-menu-btn {
+  position: absolute;
+  top: 7px;
+  right: 2px;
+
+  background: transparent;
+  border: none;
+
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  z-index: 100;
+}
+
+.annual-leave-scheduler .leave-menu-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.annual-leave-scheduler .annual-leave-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.annual-leave-scheduler .annual-leave-badge .e-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+}
+.annual-leave-scheduler .annual-leave-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+}
+.annual-leave-scheduler .annual-leave-badge .e-icons {
+  line-height: 1;
+}
+
+.annual-leave-scheduler.e-rtl .leave-menu-btn,
+.annual-leave-scheduler .e-rtl .leave-menu-btn {
+    right: auto !important;
+    left: 2px !important;
+}
+
+.annual-leave-scheduler .e-resource-name{
+    padding-top: 3px !important;
+}

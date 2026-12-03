@@ -1,0 +1,13 @@
+{
+  "Smart AI Solutions": [
+   "Scheduler"
+  ],  
+  "Calendars": [
+    "Scheduler",
+    "Calendar",
+    "DatePicker",
+    "DateRangePicker",
+    "DateTimePicker",
+    "TimePicker"
+  ]
+}

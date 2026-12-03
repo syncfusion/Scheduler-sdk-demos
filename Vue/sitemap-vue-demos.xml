@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/date-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/disabled/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/islamic-calendar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/month-picker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/multi-select/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/special-dates/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/calendar/two-way/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/date-format/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/date-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/disabled/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/form-validation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/input-mask/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/month-picker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/special-dates/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datepicker/two-way/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/date-format/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/date-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/day-span/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/form-validation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/month-range-picker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/presets/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/daterangepicker/two-way/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/date-time-format/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/date-time-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/disabled/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/form-validation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/input-mask/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/special-dates/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/datetimepicker/two-way/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/adaptive-grouping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/adaptive-rows/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/addremove-resources/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/agenda/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/auto-scheduling/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/block-events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/calendar-export-import/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/calendar-integration/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/cascading-event-editor/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/cell-dimension/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/cell-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/clipboard/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/context-menu/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/custom-month-view/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/data-virtualization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/dateheader-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/editor-customfields/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/editor-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/editor-validation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/event-action-buttons/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/event-calendar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/events-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/excel-export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/extended-views/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/external-dragdrop/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/grid-to-schedule/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/group-bychild/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/group-bydate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/group-customworkdays/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/group-editing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/header-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/header-rows/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/hide-weekend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/holiday-calendar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/inline-editing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/integration-with-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/keyboard-interaction/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/limit-concurrent-events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/local-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/month-agenda/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/multi-drag/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/overlap-events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/overview/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/print/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/quick-info-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/read-only/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/realtime-binding/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/receditor-generaterule/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/receditor-populaterule/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/recurrence-events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/reminder/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/remote-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/resource-grouping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/resource/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/resources/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/schedule-to-schedule-drag-drop/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/scheduler-with-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/scroll-to/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/search-events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/startend-hour/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/task-progress-tracker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/time-scale/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/timeline-resource/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/timeline-resourcegrouping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/timeline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/timezone/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/tooltip/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/view-configuration/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/views/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/virtual-scrolling/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/work-days/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/work-hours/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/schedule/year/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/form-validation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/input-mask/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/list-formatting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/time-format/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/time-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/timepicker/two-way/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+  </urlset>
