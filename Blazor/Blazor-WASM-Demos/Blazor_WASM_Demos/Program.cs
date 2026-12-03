@@ -13,7 +13,7 @@ using System;
 using System.Net.Http;
 using Syncfusion.Telemetry;
 
-var licenseKey = "IBomBiIAPww9HSQvXkVlQlNad11JX2NLeE53R35Yd05wdF9GYFZRRH1dQl9lSHxTdURiWH1fcXxUQWFXUkE=";
+var licenseKey = "";
 
 var builder = WebApplication.CreateBuilder(args);
 Telemetry.Disable();
