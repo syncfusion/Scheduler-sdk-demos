@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>syncfusion.samplebrowser.wpf.schedulersdk</AssemblyName>
+    <RootNamespace>syncfusion.samplebrowser.wpf</RootNamespace>
+    <DefineConstants>SCHEDULERSDK</DefineConstants>
+    <AssemblyTitle>syncfusion.samplebrowser.wpf_schedulersdk (LR)</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net9.0-windows' ">
+    <RuntimeHostConfigurationOption Include="Switch.System.Windows.Controls.DisableDynamicResourceOptimization" Value="true" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Syncfusion.SfScheduler.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfScheduler.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Shared.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfInput.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfInput.Wpf.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net90.csproj" />
+    <ProjectReference Include="../datetime/syncfusion.datetimedemos.wpf_lib_Net90.csproj" />
+    <ProjectReference Include="../scheduler/syncfusion.schedulerdemos.wpf_lib_Net90.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="AutomationMail.cs" />
+    <Resource Include="wpf-schedulersdk-splash-screen.png" />
+  </ItemGroup>
+  <PropertyGroup>
+    <ApplicationIcon>App.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="..\scheduler\Behaviors\*" />
+    <Page Remove="..\scheduler\Helper\*" />
+    <Compile Remove="..\scheduler\Views\*" />
+    <Compile Remove="..\scheduler\ViewModel\*" />
+    <Compile Remove="..\scheduler\Properties\*" />
+    <Compile Remove="..\scheduler\SchedulerDemosViewModel.cs" />
+    <None Remove="..\scheduler\packages.config" />
+    <Page Remove="..\scheduler\Views\**" />
+    <Compile Remove="..\scheduler\Model\*" />
+    <Compile Remove="..\scheduler\Converter\*" />
+    <Compile Remove="..\datetime\Assets\**" />
+    <Compile Remove="..\datetime\CalenderEdit\**" />
+    <Compile Remove="..\datetime\DatePicker\**" />
+    <Compile Remove="..\datetime\TimePicker\**" />
+    <Compile Remove="..\datetime\TimeSpanEdit\**" />
+    <Compile Remove="..\datetimeDateTimeDemosViewModel.cs" />
+    <EmbeddedResource Remove="..\datetime\Assets\**" />
+    <EmbeddedResource Remove="..\datetime\CalenderEdit\**" />
+    <EmbeddedResource Remove="..\datetime\DatePicker\**" />
+    <EmbeddedResource Remove="..\datetime\TimePicker\**" />
+    <EmbeddedResource Remove="..\datetime\TimeSpanEdit\**" />
+    <None Remove="..\datetime\Assets\**" />
+    <None Remove="..\datetime\CalenderEdit\**" />
+    <None Remove="..\datetime\DatePicker\**" />
+    <None Remove="..\datetime\TimePicker\**" />
+    <None Remove="..\datetime\TimeSpanEdit\**" />
+    <Page Remove="..\datetime\Assets\**" />
+    <Page Remove="..\datetime\CalenderEdit\**" />
+    <Page Remove="..\datetime\DatePicker\**" />
+    <Page Remove="..\datetime\TimePicker\**" />
+    <Page Remove="..\datetime\TimeSpanEdit\**" />
+  </ItemGroup>
+  <Import Project="..\targets\MultiTargeting_Net90.targets" />
+  <Import Project="..\common\demos.common.props" />
+  <PropertyGroup>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+</Project>
