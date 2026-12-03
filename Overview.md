@@ -33,8 +33,8 @@ This repository contains demo projects for the Syncfusion Scheduler SDK. The dem
 | JavaScript | [`JavaScript/schedule`](JavaScript/schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/schedule/getting-started) |
 | TypeScript | [`TypeScript/schedule`](TypeScript/schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/getting-started) |
 | Vue | [`Vue/schedule`](Vue/schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/schedule/getting-started-vue-3) |
-| ASP.NET Core | [`ASP.NET%20Core/Pages/Schedule`](ASP.NET%20Core/Pages/Schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/getting-started) |
-| ASP.NET MVC | [`ASP.NET%20MVC/Views/Schedule`](ASP.NET%20MVC/Views/Schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/schedule/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/Schedule`](ASP.NET%20Core/Pages/Schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/Schedule`](ASP.NET%20MVC/Views/Schedule) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/schedule/getting-started) |
 | .NET MAUI | [`MAUI/scheduler`](MAUI/scheduler) | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/schedule/getting-started) |
 | WPF | [`WPF/scheduler`](WPF/scheduler) | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/schedule/getting-started) |
 | Windows Forms | [`Windows/schedulecontrol`](Windows/schedulecontrol) | [Getting started](https://help.syncfusion.com/scheduler-sdk/winforms/schedule/getting-started) |
@@ -50,8 +50,8 @@ This repository contains demo projects for the Syncfusion Scheduler SDK. The dem
 | JavaScript | [`JavaScript/calendar`](JavaScript/calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/calendar/es5-getting-started) |
 | TypeScript | [`TypeScript/calendar`](TypeScript/calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/calendar/getting-started) |
 | Vue | [`Vue/calendar`](Vue/calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/calendar/getting-started) |
-| ASP.NET Core | [`ASP.NET%20Core/Pages/Calendar`](ASP.NET%20Core/Pages/Calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/calendar/getting-started) |
-| ASP.NET MVC | [`ASP.NET%20MVC/Views/Calendar`](ASP.NET%20MVC/Views/Calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/calendar/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/Calendar`](ASP.NET%20Core/Pages/Calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/calendar/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/Calendar`](ASP.NET%20MVC/Views/Calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/calendar/getting-started) |
 | .NET MAUI | [`MAUI/calendar`](MAUI/calendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/calendar/getting-started) |
 | WPF | [`WPF/datetime/CalenderEdit`](WPF/datetime/CalenderEdit) | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/calendar/getting-started) |
 | Windows Forms | [`Windows/editor/SfCalendar`](Windows/editor/SfCalendar) | [Getting started](https://help.syncfusion.com/scheduler-sdk/winforms/calendar/getting-started) |
@@ -73,8 +73,8 @@ This repository contains demo projects for the Syncfusion Scheduler SDK. The dem
 | JavaScript | [`JavaScript/datepicker`](JavaScript/datepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/date-picker/es5-getting-started) |
 | TypeScript | [`TypeScript/datepicker`](TypeScript/datepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/date-picker/getting-started) |
 | Vue | [`Vue/datepicker`](Vue/datepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/date-picker/getting-started) |
-| ASP.NET Core | [`ASP.NET%20Core/Pages/DatePicker`](ASP.NET%20Core/Pages/DatePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/date-picker/getting-started) |
-| ASP.NET MVC | [`ASP.NET%20MVC/Views/DatePicker`](ASP.NET%20MVC/Views/DatePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/date-picker/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/DatePicker`](ASP.NET%20Core/Pages/DatePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/date-picker/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/DatePicker`](ASP.NET%20MVC/Views/DatePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/date-picker/getting-started) |
 | .NET MAUI | [`MAUI/picker`](MAUI/picker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/date-picker/getting-started) |
 | WPF | [`WPF/datetime/DatePicker`](WPF/datetime/DatePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/date-picker/getting-started) |
 | WinUI | [`WinUI/datetime/Views/DatePicker`](WinUI/datetime/Views/DatePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/winui/date-picker/getting-started) |
@@ -89,8 +89,8 @@ This repository contains demo projects for the Syncfusion Scheduler SDK. The dem
 | JavaScript | [`JavaScript/timepicker`](JavaScript/timepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/time-picker/es5-getting-started) |
 | TypeScript | [`TypeScript/timepicker`](TypeScript/timepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/time-picker/getting-started) |
 | Vue | [`Vue/timepicker`](Vue/timepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/time-picker/vue3-getting-started) |
-| ASP.NET Core | [`ASP.NET%20Core/Pages/TimePicker`](ASP.NET%20Core/Pages/TimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/time-picker/getting-started) |
-| ASP.NET MVC | [`ASP.NET%20MVC/Views/TimePicker`](ASP.NET%20MVC/Views/TimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/time-picker/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/TimePicker`](ASP.NET%20Core/Pages/TimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/time-picker/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/TimePicker`](ASP.NET%20MVC/Views/TimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/time-picker/getting-started) |
 | .NET MAUI | [`MAUI/picker`](MAUI/picker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/time-picker/getting-started) |
 | WPF | [`WPF/datetime/TimePicker`](WPF/datetime/TimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/time-picker/getting-started) |
 | WinUI | [`WinUI/datetime/Views/TimePicker`](WinUI/datetime/Views/TimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/winui/time-picker/getting-started) |
@@ -105,8 +105,8 @@ This repository contains demo projects for the Syncfusion Scheduler SDK. The dem
 | JavaScript | [`JavaScript/datetimepicker`](JavaScript/datetimepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/datetime-picker/es5-getting-started) |
 | TypeScript | [`TypeScript/datetimepicker`](TypeScript/datetimepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/datetime-picker/getting-started) |
 | Vue | [`Vue/datetimepicker`](Vue/datetimepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/datetime-picker/vue3-getting-started) |
-| ASP.NET Core | [`ASP.NET%20Core/Pages/DateTimePicker`](ASP.NET%20Core/Pages/DateTimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/datetime-picker/getting-started) |
-| ASP.NET MVC | [`ASP.NET%20MVC/Views/DateTimePicker`](ASP.NET%20MVC/Views/DateTimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/datetime-picker/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/DateTimePicker`](ASP.NET%20Core/Pages/DateTimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/datetime-picker/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/DateTimePicker`](ASP.NET%20MVC/Views/DateTimePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/datetime-picker/getting-started) |
 | .NET MAUI | [`MAUI/picker`](MAUI/picker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/maui/datetime-picker/getting-started) |
 | WPF | [`WPF/datetime/DatePicker`](WPF/datetime/DatePicker) (`DateTimePickerDemo.xaml`) | [Getting started](https://help.syncfusion.com/scheduler-sdk/wpf/datetime-picker/getting-started) |
 
@@ -120,5 +120,5 @@ This repository contains demo projects for the Syncfusion Scheduler SDK. The dem
 | JavaScript | [`JavaScript/daterangepicker`](JavaScript/daterangepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/javascript/daterange-picker/es5-getting-started) |
 | TypeScript | [`TypeScript/daterangepicker`](TypeScript/daterangepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/typescript/daterange-picker/getting-started) |
 | Vue | [`Vue/daterangepicker`](Vue/daterangepicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/vue/daterange-picker/vue3-getting-started) |
-| ASP.NET Core | [`ASP.NET%20Core/Pages/DateRangePicker`](ASP.NET%20Core/Pages/DateRangePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/daterange-picker/getting-started) |
-| ASP.NET MVC | [`ASP.NET%20MVC/Views/DateRangePicker`](ASP.NET%20MVC/Views/DateRangePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/daterange-picker/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/DateRangePicker`](ASP.NET%20Core/Pages/DateRangePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/daterange-picker/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/DateRangePicker`](ASP.NET%20MVC/Views/DateRangePicker) | [Getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-mvc/daterange-picker/getting-started) |
