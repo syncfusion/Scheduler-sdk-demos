@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Vol 4\\Installer\\SDK demos\\winforms\\editor\\SfDateTimeEdit\\Getting Started\\CS\\SfDateTimeEdit_NET80.csproj": {}
+  },
+  "projects": {
+    "D:\\Vol 4\\Installer\\SDK demos\\winforms\\editor\\SfDateTimeEdit\\Getting Started\\CS\\SfDateTimeEdit_NET80.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Vol 4\\Installer\\SDK demos\\winforms\\editor\\SfDateTimeEdit\\Getting Started\\CS\\SfDateTimeEdit_NET80.csproj",
+        "projectName": "SfDateTimeEdit_2015",
+        "projectPath": "D:\\Vol 4\\Installer\\SDK demos\\winforms\\editor\\SfDateTimeEdit\\Getting Started\\CS\\SfDateTimeEdit_NET80.csproj",
+        "packagesPath": "C:\\Users\\MuniappanSubramanian\\.nuget\\packages\\",
+        "outputPath": "D:\\Vol 4\\Installer\\SDK demos\\winforms\\editor\\SfDateTimeEdit\\Getting Started\\CS\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "D:\\Vol 4\\SPBuild\\IL\\Scheduler SDK\\35.2.12\\ToolboxNuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\MuniappanSubramanian\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Syncfusion Toolbox for Scheduler SDK.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nexus.syncfusioninternal.com/repository/nuget-hosted/": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Syncfusion.Core.WinForms": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Grid.Windows": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.HighContrastTheme.WinForms": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Licensing": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Office2016Theme.WinForms": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Office2019Theme.WinForms": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.SfInput.WinForms": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Shared.Base": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Shared.Windows": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.SpellChecker.Base": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Telemetry": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Tools.Base": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            },
+            "Syncfusion.Tools.Windows": {
+              "target": "Package",
+              "version": "[35.2.12, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
