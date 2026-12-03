@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Products>
+
+<!-- Region Calendar -->
+
+<Product Name="Schedule" Category="Schedule" EnableSecondLevel="False">
+    <Sample Name="Scheduler" Category ="Schedule" SourcePath="schedulecontrol\Scheduler Demo" ImagePath="schedulecontrol\Scheduler Demo\Images\SchedulerDemo.png"/>
+    <Sample Name="Scheduler With Recurrence" Category ="Schedule" SourcePath="schedulecontrol\Scheduler With Recurrence Demo" ImagePath="schedulecontrol\Scheduler With Recurrence Demo\Images\SchedulerWithRecurrenceDemo.png" IsNETCoreSupported="False"/>
+  </Product>
+
+  <Product Name="Calendar" Category="Calendar" EnableSecondLevel="True">
+    <Sample Name="Getting Started" Category = "Calendar" SourcePath="editor\SfCalendar\Getting Started" ImagePath="editor\Images\GettingStarted.png" IsNETCoreSupported="True"/>
+    <Sample Name="Disabled Dates" Category = "Calendar" SourcePath="editor\SfCalendar\Disabled Dates" ImagePath="editor\Images\DisabledDates.png" IsNETCoreSupported="True"/>
+    <Sample Name="Special Dates" Category = "Calendar" SourcePath="editor\SfCalendar\Special Dates" ImagePath="editor\Images\SpecialDates.png" IsNETCoreSupported="True"/>
+    <Sample Name="Cell Customization" Category = "Calendar" SourcePath="editor\SfCalendar\Cell Customization" ImagePath="editor\Images\Appointment.png" IsNETCoreSupported="True" />
+  </Product>
+   
+  <Product Name="DateTime Edit" Category="DateTime Edit" EnableSecondLevel="False">
+	  <Sample Name="Getting Started" Category = "DateTime Edit" SourcePath="editor\SfDateTimeEdit\Getting Started" ImagePath="editor\Images\SfDateTimeEdit.png" IsNETCoreSupported="True"/>
+  </Product>
+
+  <Product Name="Clock" Category="Clock" EnableSecondLevel="False">
+    <Sample Name="Analog Clock" Category = "Clock" SourcePath="editor\Clock\Clock" ImagePath="editor\Images\clock.png" IsNETCoreSupported="True"/>
+    <Sample Name="Digital Clock" Category = "Clock" SourcePath="editor\Clock\Digital Clock" ImagePath="editor\Images\digitalclock.png"/>
+  </Product>
+<!-- End of Region Calendar -->  
+
+</Products>
